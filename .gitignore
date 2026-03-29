@@ -1,0 +1,25 @@
+# Dataset — too large for GitHub, build locally using extract_frames.py
+dataset/
+
+# Videos — way too large
+videos/
+
+# Trained model weights — large binary files
+*.npz
+
+# Output images from training and prediction
+training_history.png
+prediction_result.png
+confusion_matrix.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
